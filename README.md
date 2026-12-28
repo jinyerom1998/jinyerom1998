@@ -46,5 +46,6 @@
 
 
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jinyerom1998&layout=compact)
-![jinyerom1998's GitHub stats](https://github-readme-stats.vercel.app/api?username=jinyerom1998&show_icons=true&theme=tokyonight)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs?username=jinyerom1998&layout=compact)
+<br>
+![jinyerom1998's github stats](https://github-readme-stats-f7vn.vercel.app/api?username=jinyerom1998)
